@@ -177,6 +177,7 @@ This practice helps me build consistency, improve coding interview preparation, 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/pranayyadav998/DSA/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0069-sqrtx](https://github.com/pranayyadav998/DSA/tree/main/0069-sqrtx/) | Easy |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/pranayyadav998/DSA/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
+| [0278-first-bad-version](https://github.com/pranayyadav998/DSA/tree/main/0278-first-bad-version/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/pranayyadav998/DSA/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0658-find-k-closest-elements](https://github.com/pranayyadav998/DSA/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/pranayyadav998/DSA/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
@@ -506,4 +507,8 @@ This practice helps me build consistency, improve coding interview preparation, 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [4062-transform-array-using-pair-operations](https://github.com/pranayyadav998/DSA/tree/main/4062-transform-array-using-pair-operations/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/pranayyadav998/DSA/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
